@@ -7,7 +7,7 @@ name = "Wiki-Go"
 description.en = "Databaseless flat-file wiki platform"
 description.fr = "Plate-forme wiki moderne sans base de données"
 
-version = "1.10.0~ynh1"
+version = "1.10.1~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -55,12 +55,12 @@ ram.runtime = "50M"
     in_subdir = false
     extract = false
     rename = "wiki-go"
-    amd64.url = "https://github.com/leomoon-studios/wiki-go/releases/download/v1.10.0/wiki-go-linux-amd64"
-    amd64.sha256 = "0e17ec0fa0c5c51425f4d0d651b9ddc8263a853b43ab169f8b058ce46505b6f7"
-    arm64.url = "https://github.com/leomoon-studios/wiki-go/releases/download/v1.10.0/wiki-go-linux-arm64"
-    arm64.sha256 = "d7888f8ecc3c8c0612f24ed54ca7e52430d7a8550adcd32a018ab6b71778a847"
-    armhf.url = "https://github.com/leomoon-studios/wiki-go/releases/download/v1.10.0/wiki-go-linux-armv7"
-    armhf.sha256 = "8d2a004dc10cc03b5acfc57133ac0ae3b29a775d7703b3059b4ed250775d5c0d"
+    amd64.url = "https://github.com/leomoon-studios/wiki-go/releases/download/v1.10.1/wiki-go-linux-amd64"
+    amd64.sha256 = "24480cb6522d74b08166cf7b1985725e273fadd3959ee801bdca1a9ce5164107"
+    arm64.url = "https://github.com/leomoon-studios/wiki-go/releases/download/v1.10.1/wiki-go-linux-arm64"
+    arm64.sha256 = "89704603915518c1f4434866ce413a6b28c7917947b903f4f79359845680fcfb"
+    armhf.url = "https://github.com/leomoon-studios/wiki-go/releases/download/v1.10.1/wiki-go-linux-armv7"
+    armhf.sha256 = "6ad27dd3bb376caa85ed600c4fb7381017c93e0ba0f60ae312c54ad297f6eab4"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "wiki-go-linux-amd64"
